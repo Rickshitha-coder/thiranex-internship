@@ -1,0 +1,101 @@
+OrderID,CustomerName,Product,Price,Quantity,City,Revenue
+1,Meena,Tablet,15000,4,Chennai,60000
+2,Rahul,Laptop,15000,4,Mumbai,60000
+3,Kiran,Laptop,20000,3,Chennai,60000
+4,Rahul,Laptop,15000,4,Delhi,60000
+5,Rahul,Tablet,15000,4,Delhi,60000
+6,Priya,Laptop,10000,2,Not Specified,20000
+7,Kiran,Headphones,10000,4,Chennai,40000
+8,Kiran,Laptop,10000,1,Not Specified,10000
+9,Kiran,Headphones,10000,4,Delhi,40000
+10,Rahul,Headphones,20000,4,Chennai,80000
+11,Meena,Headphones,10000,3,Chennai,30000
+12,Kiran,Tablet,15000,1,Not Specified,15000
+13,Unknown,Tablet,25000,4,Delhi,100000
+14,Rahul,Tablet,10000,4,Chennai,40000
+15,Priya,Laptop,20000,2,Not Specified,40000
+16,Meena,Headphones,20000,4,Delhi,80000
+17,Unknown,Tablet,10000,4,Not Specified,40000
+18,Unknown,Tablet,25000,2,Mumbai,50000
+19,Priya,Laptop,10000,3,Chennai,30000
+20,Meena,Tablet,20000,4,Mumbai,80000
+21,Rahul,Laptop,15000,2,Delhi,30000
+22,Arun,Phone,15000,1,Mumbai,15000
+23,Meena,Tablet,20000,3,Mumbai,60000
+24,Priya,Phone,10000,1,Delhi,10000
+25,Unknown,Laptop,15000,1,Not Specified,15000
+26,Rahul,Headphones,10000,2,Mumbai,20000
+27,Meena,Tablet,10000,4,Not Specified,40000
+28,Arun,Laptop,15000,2,Mumbai,30000
+29,Arun,Headphones,15000,2,Not Specified,30000
+30,Kiran,Headphones,15000,2,Delhi,30000
+31,Kiran,Phone,15000,2,Mumbai,30000
+32,Priya,Laptop,20000,3,Delhi,60000
+33,Meena,Headphones,10000,4,Mumbai,40000
+34,Meena,Tablet,25000,1,Delhi,25000
+35,Unknown,Tablet,10000,1,Delhi,10000
+36,Unknown,Phone,10000,4,Mumbai,40000
+37,Unknown,Headphones,20000,1,Mumbai,20000
+38,Kiran,Laptop,10000,4,Mumbai,40000
+39,Meena,Tablet,15000,1,Chennai,15000
+40,Meena,Headphones,15000,2,Not Specified,30000
+41,Arun,Headphones,15000,1,Chennai,15000
+42,Kiran,Phone,25000,4,Chennai,100000
+43,Rahul,Tablet,10000,4,Delhi,40000
+44,Kiran,Tablet,10000,4,Mumbai,40000
+45,Rahul,Laptop,20000,4,Not Specified,80000
+46,Arun,Tablet,15000,4,Delhi,60000
+47,Priya,Laptop,25000,3,Chennai,75000
+48,Meena,Tablet,15000,3,Mumbai,45000
+49,Arun,Phone,15000,1,Delhi,15000
+50,Meena,Tablet,15000,4,Mumbai,60000
+51,Unknown,Laptop,20000,1,Delhi,20000
+52,Priya,Laptop,20000,4,Mumbai,80000
+53,Priya,Phone,10000,4,Chennai,40000
+54,Arun,Tablet,25000,3,Not Specified,75000
+55,Priya,Tablet,15000,3,Chennai,45000
+56,Rahul,Phone,15000,2,Not Specified,30000
+57,Priya,Tablet,20000,3,Mumbai,60000
+58,Meena,Tablet,10000,2,Delhi,20000
+59,Meena,Laptop,10000,2,Chennai,20000
+60,Meena,Tablet,15000,2,Not Specified,30000
+61,Meena,Tablet,20000,2,Chennai,40000
+62,Rahul,Phone,25000,2,Not Specified,50000
+63,Kiran,Phone,20000,1,Chennai,20000
+64,Unknown,Headphones,15000,3,Not Specified,45000
+65,Arun,Laptop,15000,2,Not Specified,30000
+66,Meena,Tablet,20000,4,Mumbai,80000
+67,Priya,Tablet,15000,3,Not Specified,45000
+68,Meena,Headphones,20000,3,Mumbai,60000
+69,Priya,Tablet,15000,2,Not Specified,30000
+70,Unknown,Laptop,20000,1,Delhi,20000
+71,Unknown,Headphones,20000,2,Delhi,40000
+72,Unknown,Laptop,15000,1,Delhi,15000
+73,Priya,Headphones,15000,4,Not Specified,60000
+74,Meena,Headphones,10000,3,Mumbai,30000
+75,Unknown,Phone,10000,4,Mumbai,40000
+76,Rahul,Laptop,15000,1,Not Specified,15000
+77,Priya,Tablet,10000,1,Delhi,10000
+78,Priya,Tablet,20000,4,Delhi,80000
+79,Meena,Laptop,15000,1,Mumbai,15000
+80,Priya,Tablet,10000,4,Delhi,40000
+81,Priya,Tablet,10000,3,Chennai,30000
+82,Unknown,Laptop,15000,4,Mumbai,60000
+83,Meena,Headphones,15000,3,Delhi,45000
+84,Unknown,Laptop,20000,4,Mumbai,80000
+85,Unknown,Headphones,15000,1,Chennai,15000
+86,Meena,Tablet,15000,4,Mumbai,60000
+87,Arun,Tablet,10000,1,Mumbai,10000
+88,Unknown,Tablet,15000,4,Mumbai,60000
+89,Rahul,Phone,15000,4,Mumbai,60000
+90,Rahul,Headphones,10000,2,Chennai,20000
+91,Priya,Phone,15000,1,Not Specified,15000
+92,Rahul,Phone,10000,2,Mumbai,20000
+93,Priya,Laptop,15000,1,Mumbai,15000
+94,Arun,Phone,25000,2,Delhi,50000
+95,Meena,Laptop,25000,3,Mumbai,75000
+96,Meena,Laptop,20000,4,Delhi,80000
+97,Meena,Phone,10000,1,Not Specified,10000
+98,Rahul,Headphones,10000,1,Chennai,10000
+99,Arun,Headphones,20000,4,Chennai,80000
+100,Rahul,Headphones,20000,1,Not Specified,20000

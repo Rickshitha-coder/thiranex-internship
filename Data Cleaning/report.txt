@@ -1,0 +1,5 @@
+Total Sales: 4115000
+Average Price: 15550.0
+Total Orders: 100
+Top Product: Tablet
+Top City: Mumbai
